@@ -1,0 +1,9 @@
+deal_name,deal_value,deal_stage,expected_close,company_name,probability,deal_source,description
+Acme Enterprise Deal,150000,Negotiation,2024-06-15,Acme Corp,70,Website,Enterprise platform license
+Globex Platform,75000,Qualification,2024-07-20,Globex Inc,30,Referral,Manufacturing platform
+Initech Upgrade,200000,Proposal,2024-05-30,Initech LLC,50,Trade Show,System upgrade project
+Umbrella Expansion,500000,Closed Won,2024-04-10,Umbrella Corp,100,Direct,Healthcare expansion
+Stark Migration,320000,Needs Analysis,2024-08-01,Stark Industries,20,Partner,Cloud migration
+Wayne Digital,180000,Prospecting,2024-09-15,Wayne Enterprises,10,Cold Call,Digital transformation
+Cyberdyne AI Suite,95000,Value Proposition,2024-07-01,Cyberdyne Systems,40,Webinar,AI product suite
+Soylent Analytics,60000,Qualification,2024-06-30,Soylent Corp,25,Inbound,Analytics platform

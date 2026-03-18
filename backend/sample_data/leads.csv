@@ -1,0 +1,6 @@
+lead_name,lead_email,lead_phone,lead_company,title,lead_source,lead_status,industry,city,state,country
+Chris Evans,chris.evans@newco.com,555-1100,NewCo Inc,Marketing Director,Website,Open - Not Contacted,Technology,Seattle,WA,USA
+Pat Johnson,pat.johnson@freshstart.com,555-1200,Fresh Start LLC,VP Sales,Trade Show,Working - Contacted,Retail,Denver,CO,USA
+Sam Williams,sam.williams@bluesky.com,555-1300,Blue Sky Corp,CEO,Referral,Open - Not Contacted,Consulting,Miami,FL,USA
+Jordan Taylor,jordan.taylor@nexgen.com,555-1400,NexGen Tech,CTO,Webinar,Working - Contacted,AI/ML,San Jose,CA,USA
+Alex Morgan,alex.morgan@greenfield.com,555-1500,Greenfield Inc,Director,Conference,Open - Not Contacted,Agriculture,Des Moines,IA,USA

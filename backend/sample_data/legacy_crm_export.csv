@@ -1,0 +1,11 @@
+company_name,company_industry,company_phone,company_website,contact_fullname,contact_email,contact_phone,contact_title,deal_name,deal_value,deal_stage,expected_close,deal_source
+Acme Corp,Technology,555-0100,www.acme.com,John Smith,john.smith@acme.com,555-0101,VP Sales,Acme Enterprise Deal,150000,Negotiation,2024-06-15,Website
+Globex Inc,Manufacturing,555-0200,www.globex.com,Jane Doe,jane.doe@globex.com,555-0201,CTO,Globex Platform,75000,Qualification,2024-07-20,Referral
+Initech LLC,Finance,555-0300,www.initech.com,Bob Wilson,bob.wilson@initech.com,555-0301,Director,Initech Upgrade,200000,Proposal,2024-05-30,Trade Show
+Umbrella Corp,Healthcare,555-0400,www.umbrella.com,Alice Brown,alice.brown@umbrella.com,555-0401,CEO,Umbrella Expansion,500000,Closed Won,2024-04-10,Direct
+Stark Industries,Aerospace,555-0500,www.stark.com,Tony Rogers,tony.rogers@stark.com,555-0501,CIO,Stark Migration,320000,Needs Analysis,2024-08-01,Partner
+Wayne Enterprises,Conglomerate,555-0600,www.wayne.com,Bruce Lee,bruce.lee@wayne.com,555-0601,VP Engineering,Wayne Digital,180000,Prospecting,2024-09-15,Cold Call
+Cyberdyne Systems,AI/ML,555-0700,www.cyberdyne.com,Sarah Connor,sarah.connor@cyberdyne.com,555-0701,Head of Product,Cyberdyne AI Suite,95000,Value Proposition,2024-07-01,Webinar
+Soylent Corp,Food Tech,555-0800,www.soylent.com,Edward Green,edward.green@soylent.com,555-0801,COO,Soylent Analytics,60000,Qualification,2024-06-30,Inbound
+Weyland Corp,Space,555-0900,www.weyland.com,Ellen Ripley,ellen.ripley@weyland.com,555-0901,VP Operations,Weyland Explorer,450000,Negotiation,2024-05-15,Conference
+Tyrell Corp,Biotech,555-1000,www.tyrell.com,Rick Deckard,rick.deckard@tyrell.com,555-1001,Sales Director,Tyrell Nexus,275000,Proposal,2024-08-20,Website

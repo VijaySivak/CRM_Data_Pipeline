@@ -1,0 +1,9 @@
+company_name,industry,company_phone,website,billing_street,billing_city,billing_state,billing_country,annual_revenue,num_employees,description
+Acme Corp,Technology,555-0100,www.acme.com,100 Main St,San Francisco,CA,USA,5000000,250,Leading tech company
+Globex Inc,Manufacturing,555-0200,www.globex.com,200 Oak Ave,Chicago,IL,USA,12000000,800,Global manufacturing leader
+Initech LLC,Finance,555-0300,www.initech.com,300 Wall St,New York,NY,USA,8000000,450,Financial services firm
+Umbrella Corp,Healthcare,555-0400,www.umbrella.com,400 Health Dr,Boston,MA,USA,25000000,2000,Healthcare innovation
+Stark Industries,Aerospace,555-0500,www.stark.com,500 Sky Blvd,Los Angeles,CA,USA,50000000,5000,Aerospace and defense
+Wayne Enterprises,Conglomerate,555-0600,www.wayne.com,600 Park Ave,Gotham,NJ,USA,75000000,10000,Diversified conglomerate
+Cyberdyne Systems,AI/ML,555-0700,www.cyberdyne.com,700 Neural Way,Austin,TX,USA,3000000,150,AI research company
+Soylent Corp,Food Tech,555-0800,www.soylent.com,800 Green St,Portland,OR,USA,2000000,100,Sustainable food tech
